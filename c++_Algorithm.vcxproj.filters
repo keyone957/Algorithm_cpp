@@ -69,6 +69,9 @@
     <ClCompile Include="leetcode 797 K 정류장 내에서 가장 저렴한 항공편.cpp">
       <Filter>소스 파일</Filter>
     </ClCompile>
+    <ClCompile Include="leetcode 752 open the lock.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include=".editorconfig" />
