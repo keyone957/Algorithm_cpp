@@ -72,8 +72,20 @@
     <ClCompile Include="leetcode 752 open the lock.cpp">
       <Filter>소스 파일</Filter>
     </ClCompile>
+    <ClCompile Include="boj 7795 먹을 것인가 먹힐 것인가.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="boj 2146 다리 만들기.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="boj 14921 용액 합성하기.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include=".editorconfig" />
+    <None Include="code.cs">
+      <Filter>소스 파일</Filter>
+    </None>
   </ItemGroup>
 </Project>
